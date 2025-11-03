@@ -1,0 +1,35 @@
+name: ecodrop
+description: A Flutter app for smart e-waste recycling with eco-credits rewards
+
+# Developer Information
+# Developed by: MOHAMMED ABDUL ADEEB & SHAIK CEZAN
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  shared_preferences: ^2.2.2
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.1.0
+  lucide_icons: ^0.257.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Remove non-existent asset directories to fix warnings
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/data/
